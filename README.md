@@ -15,9 +15,9 @@ Supported catalog formats: **VLESS, VMess, Trojan, Shadowsocks and Hysteria2**. 
 ## Catalog
 
 <!-- catalog-summary:start -->
-**Catalog: 65 configurations** · [All protocols](https://raw.githubusercontent.com/BIN-Network/Free-VPN-Configs/main/catalog/all.txt) · [By protocol](catalog/README.md)
+**Catalog: 84 configurations** · [All protocols](https://raw.githubusercontent.com/BIN-Network/Free-VPN-Configs/main/catalog/all.txt) · [By protocol](catalog/README.md)
 
-Oldest verification: `2026-11-30T19:48:55.597273Z` · Earliest expiry: `2026-11-30T21:07:49.014205Z`.
+Oldest verification: `2026-11-30T20:07:32.846656Z` · Earliest expiry: `2026-11-30T21:07:49.014205Z`.
 <!-- catalog-summary:end -->
 
 > [Current subscriptions](catalog/README.md) · [Catalog status](catalog/status.json). The catalog is refreshed every 20 minutes. Verification timestamps reflect actual tests, not refresh times.
