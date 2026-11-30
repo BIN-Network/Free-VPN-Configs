@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  <a href="docs/README.ru.md">Русский</a> · <a href="#catalog">Catalog</a> · <a href="docs/testing.md">Beta testing</a> · <a href="docs/verification.md">Verification</a> · <a href="https://github.com/BIN-Network/Free-VPN-Configs/issues">Feedback</a>
+  <a href="docs/README.ru.md">Русский</a> · <a href="docs/README.zh.md">中文</a> · <a href="docs/README.fa.md">فارسی</a> · <a href="#catalog">Catalog</a> · <a href="docs/testing.md">Beta testing</a> · <a href="docs/verification.md">Verification</a> · <a href="https://github.com/BIN-Network/Free-VPN-Configs/issues">Feedback</a>
 </p>
 
 # Free VPN Configs
@@ -22,6 +22,12 @@ Supported catalog formats: **VLESS, VMess, Trojan, Shadowsocks and Hysteria2**. 
 | [Subscription formats](docs/subscriptions.md) | Import and format guide | Documented |
 | [Verification policy](docs/verification.md) | Eligibility, testing and freshness | Documented |
 | [BIN Free 03.02.36 beta](docs/testing.md) | Android download and test scenarios | Available |
+
+## Quick start
+
+[Download BIN Free beta](https://github.com/BIN-Network/Free-VPN-Configs/releases) · [Client setup](docs/clients.md) · [Join beta testing](docs/testing.md).
+
+If the catalog is useful, consider starring the repository on GitHub.
 
 ## Verification
 

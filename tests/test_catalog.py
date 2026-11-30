@@ -39,6 +39,16 @@ class CatalogTests(unittest.TestCase):
         self.published()
         self.assertEqual(self.check(), ("published", 1))
 
+    def test_combined(self):
+        self.published()
+        data = (self.root / "vless.txt").read_bytes()
+        (self.root / "all.txt").write_bytes(data)
+        self.manifest["combined"] = dict(path="all.txt", count=1, sha256=hashlib.sha256(data).hexdigest())
+        self.assertEqual(self.check(), ("published", 1))
+        (self.root / "all.txt").write_text("wrong")
+        with self.assertRaises(ValueError):
+            self.check()
+
     def test_bad_checksum(self):
         self.published()
         (self.root / "vless.txt").write_text("changed")

@@ -65,6 +65,18 @@ def validate(root):
             seen.add(line)
         count += len(lines)
     require(count == total, "manifest total mismatch")
+    combined = manifest.get("combined")
+    if combined is not None:
+        require(state == "published" and combined.get("path") == "all.txt", "invalid combined file")
+        path = root / "all.txt"
+        expected.add("all.txt")
+        require(path.is_file() and not path.is_symlink(), "missing combined file")
+        data = path.read_bytes()
+        require(hashlib.sha256(data).hexdigest() == combined["sha256"], "combined checksum mismatch")
+        require(data.endswith(b"\n") and b"\r" not in data, "invalid combined line endings")
+        lines = data.decode("utf-8").splitlines()
+        require(len(lines) == len(set(lines)) == total == combined["count"] and set(lines) == seen,
+                "combined file differs from protocol files")
     require(all(p.name in expected and p.is_file() and not p.is_symlink() for p in root.iterdir()),
             "unexpected catalog file or directory")
     return state, count

@@ -1,12 +1,18 @@
 <p align="center"><img src="../assets/banner.svg" alt="BIN Network" width="100%"></p>
 
-[English](../README.md) · [Статус каталога](../catalog/status.json) · [Обратная связь](https://github.com/BIN-Network/Free-VPN-Configs/issues)
+[English](../README.md) · [中文](README.zh.md) · [فارسی](README.fa.md) · [Статус каталога](../catalog/status.json) · [Обратная связь](https://github.com/BIN-Network/Free-VPN-Configs/issues)
 
 # BIN Network: публичный каталог
 
 Проект предназначен для публикации разрешённых к распространению VPN- и прокси-конфигураций, прошедших проверку NAAVI. Поддерживаемые форматы: VLESS, VMess, Trojan, Shadowsocks и Hysteria2.
 
 **Актуальные подписки:** [каталог](../catalog/README.md) · [статус и контрольные суммы](../catalog/status.json). Обновление каждые 20 минут; время проверки указывается фактическое.
+
+## Быстрый старт
+
+[Скачать BIN Free beta](https://github.com/BIN-Network/Free-VPN-Configs/releases) · [Настройка клиентов](clients.md) · [Участие в тестировании](testing.md).
+
+Если проект полезен, поставьте звезду на GitHub.
 
 ## Как устроен проект
 
