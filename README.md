@@ -14,7 +14,7 @@ Supported catalog formats: **VLESS, VMess, Trojan, Shadowsocks and Hysteria2**. 
 
 ## Catalog
 
-> **Status: preparing the first public snapshot.** The subscription feed is not published yet. The Android beta is available from the official download server. The [machine-readable status](catalog/status.json) is the authoritative publication record.
+> [Current subscriptions](catalog/README.md) · [Catalog status](catalog/status.json). The catalog is refreshed every 20 minutes. Verification timestamps reflect actual tests, not refresh times.
 
 | Resource | Purpose | Status |
 | --- | --- | --- |
@@ -25,7 +25,7 @@ Supported catalog formats: **VLESS, VMess, Trojan, Shadowsocks and Hysteria2**. 
 
 ## Verification
 
-Configurations are published only after permission to redistribute and test evidence have been established. A successful connectivity test is not a guarantee of anonymity, safety or future availability. Never use an untrusted public proxy for sensitive traffic.
+Configurations are matched to public source files with repository license notices and valid test evidence. See [source notices](docs/source-notices.md). A successful connectivity test is not a guarantee of anonymity, safety or future availability. Never use an untrusted public proxy for sensitive traffic.
 
 ## Support the project
 
@@ -49,7 +49,7 @@ BIN Network is open to collaboration on practical software projects: website and
 
 | Path | Contents |
 | --- | --- |
-| `catalog/` | Public snapshot metadata and future verified subscription files |
+| `catalog/` | Current public subscriptions and snapshot metadata |
 | `docs/` | Usage, testing and publication policy |
 | `tools/` | Snapshot validation tools |
 | `.github/` | Issue forms and repository checks |

@@ -1,7 +1,13 @@
-# Public catalog
+# Public subscriptions / Публичные подписки
 
-`status.json` is the authoritative index. No client should import a pending snapshot. A published snapshot contains a positive number of authorized verified entries in UTF-8 text files, listed in the manifest with SHA-256 checksums.
+The publication job runs every 20 minutes. The test timestamp in the manifest is the actual NAAVI verification time, not the publication time. Expired records are removed.
 
-File convention: `<protocol>.txt`; one URI per line, LF line endings, no private or internal records. A snapshot with no approved entries is not a published subscription.
+Обновление каталога каждые 20 минут. Время проверки указано фактическое; просроченные записи удаляются.
 
-Schema: `schema_version`, `state` (`pending` or `published`), `snapshot_at` (UTC ISO 8601, null while pending), `total_configs`, and `files` (each with `path`, `protocol`, `count`, `sha256`).
+[Catalog status](status.json)
+
+| Protocol | Entries | Raw subscription |
+| --- | ---: | --- |
+| hysteria2 | 4 | [Copy URL](https://raw.githubusercontent.com/BIN-Network/Free-VPN-Configs/main/catalog/hysteria2.txt) |
+| shadowsocks | 1 | [Copy URL](https://raw.githubusercontent.com/BIN-Network/Free-VPN-Configs/main/catalog/shadowsocks.txt) |
+| vless | 22 | [Copy URL](https://raw.githubusercontent.com/BIN-Network/Free-VPN-Configs/main/catalog/vless.txt) |
