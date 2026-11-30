@@ -33,12 +33,6 @@ Help maintain BIN Network, develop the client and fund server infrastructure. Co
 
 **[Support BIN Network via YooMoney](https://yoomoney.ru/fundraise/1LSDLOSL4UP.261130)**
 
-## Collaboration
-
-We are open to collaboration on website and Android application development, backend services, API integrations, business process automation and ongoing technical support. We are also interested in partnerships on network software and testing.
-
-For project inquiries, contact us through [Master Business](https://master-business.ru/).
-
 ## Work with us
 
 BIN Network is open to collaboration on practical software projects: website and application development, API integrations, business process automation, and ongoing technical support. We discuss the scope and requirements before taking on a project.
