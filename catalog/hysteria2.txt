@@ -1,4 +1,2 @@
-hysteria2://0beec9ba-b59c-506d-ab9f-6a408cbc8972@31.59.74.181:31443?sni=tia.kunisosi.bid
-hysteria2://2394e300-ebf5-11f1-b313-1b16cabe5eff@23.237.193.210:8444?sni=apkaz-1.bosx.net
 hysteria2://2394e300-ebf5-11f1-b313-1b16cabe5eff@66.90.110.84:48263?sni=c6ytl9iep497.bosfiles.net
 hysteria2://2394e300-ebf5-11f1-b313-1b16cabe5eff@apkaz-1.bosx.net:8444?sni=apkaz-1.bosx.net&security=tls

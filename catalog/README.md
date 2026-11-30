@@ -1,13 +1,13 @@
 # Public subscriptions / Публичные подписки
 
-The publication job runs every 20 minutes. The test timestamp in the manifest is the actual NAAVI verification time, not the publication time. Expired records are removed.
+Refresh: every 20 minutes. Verification and expiry are recorded in [status.json](status.json).
+Обновление каждые 20 минут. Время проверки и срок действия указаны в [status.json](status.json).
 
-Обновление каталога каждые 20 минут. Время проверки указано фактическое; просроченные записи удаляются.
+**[All protocols / Все протоколы](https://raw.githubusercontent.com/BIN-Network/Free-VPN-Configs/main/catalog/all.txt)** · 19
 
-[Catalog status](status.json)
-
-| Protocol | Entries | Raw subscription |
+| Protocol / Протокол | Entries | Raw URL |
 | --- | ---: | --- |
-| hysteria2 | 4 | [Copy URL](https://raw.githubusercontent.com/BIN-Network/Free-VPN-Configs/main/catalog/hysteria2.txt) |
-| shadowsocks | 1 | [Copy URL](https://raw.githubusercontent.com/BIN-Network/Free-VPN-Configs/main/catalog/shadowsocks.txt) |
-| vless | 22 | [Copy URL](https://raw.githubusercontent.com/BIN-Network/Free-VPN-Configs/main/catalog/vless.txt) |
+| `Hysteria2` | 2 | [RAW](https://raw.githubusercontent.com/BIN-Network/Free-VPN-Configs/main/catalog/hysteria2.txt) |
+| `VLESS` | 17 | [RAW](https://raw.githubusercontent.com/BIN-Network/Free-VPN-Configs/main/catalog/vless.txt) |
+
+[Client guide / Инструкция](../docs/clients.md)
