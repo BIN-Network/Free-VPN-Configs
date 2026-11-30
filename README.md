@@ -37,7 +37,7 @@ If the catalog is useful, consider starring the repository on GitHub.
 
 ## Verification
 
-Configurations are matched to public source files with repository license notices and valid test evidence. See [source notices](docs/source-notices.md). A successful connectivity test is not a guarantee of anonymity, safety or future availability. Never use an untrusted public proxy for sensitive traffic.
+Configurations are collected from public sources and published only after NAAVI verification: three separate live tests through the real core, no exits in Russia, and expiry within 24 hours. License notices of sources that publish them are kept in [source notices](docs/source-notices.md). A successful connectivity test is not a guarantee of anonymity, safety or future availability. Never use an untrusted public proxy for sensitive traffic.
 
 ## Support the project
 
