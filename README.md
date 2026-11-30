@@ -51,6 +51,10 @@ Help maintain BIN Network, develop the client and fund server infrastructure. Co
 - Follow the [testing guide](docs/testing.md) if you want to participate in BIN testing.
 - See [contribution rules](CONTRIBUTING.md) before proposing a source.
 
+## License
+
+Every route in the catalog carries the **BIN ✓ verified** mark with its test time. Code: [MIT](LICENSE). Catalog data: [CC BY 4.0](DATA-LICENSE.md) — reuse is welcome with a credit to BIN Network.
+
 ## Repository layout
 
 | Path | Contents |
