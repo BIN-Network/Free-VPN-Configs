@@ -1,6 +1,6 @@
 # BIN beta testing / Тестирование BIN
 
-The public beta download has not been released in this repository. When an approved beta is available, the release notes will identify its version, supported platforms, checksum and known limitations. Do not install APK files from unknown mirrors.
+**BIN Free 03.02.36 (30236)** — Android 8.0+ beta. [Download APK](https://api.master-business.ru/api/bin/download/03.02.36/apk) · [SHA-256 and metadata](../releases/beta.json) · [GitHub Releases](https://github.com/BIN-Network/Free-VPN-Configs/releases). The APK uses a debug signing certificate. This is not a production-signed release.
 
 ## Test scenarios
 
@@ -19,4 +19,4 @@ Do not upload credentials, private subscription URLs, full IP addresses tied to 
 
 ## По-русски
 
-Публичная тестовая сборка ещё не опубликована. После выхода проверяйте подключение, переключение сетей, стабильность, импорт подписки и интерфейс. Указывайте версию приложения, ОС, тип сети и шаги воспроизведения. Личные данные, токены и частные подписки не прикладывайте.
+[Скачать BIN Free 03.02.36](https://api.master-business.ru/api/bin/download/03.02.36/apk) для Android 8.0 и новее. Это тестовая сборка с отладочной подписью. Проверяйте подключение, переключение сетей, стабильность, импорт подписки и интерфейс. Указывайте версию приложения, ОС, тип сети и шаги воспроизведения. Личные данные, токены и частные подписки не прикладывайте.

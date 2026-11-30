@@ -1,0 +1,24 @@
+name: BIN beta release
+on:
+  push:
+    tags:
+      - 'bin-free-*'
+permissions:
+  contents: write
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+      - name: Fetch and verify approved APK
+        shell: bash
+        run: |
+          set -euo pipefail
+          python3 tools/fetch_beta.py "${GITHUB_REF_NAME}"
+      - name: Publish prerelease
+        env:
+          GH_TOKEN: ${{ github.token }}
+        shell: bash
+        run: |
+          set -euo pipefail
+          gh release create "${GITHUB_REF_NAME}" dist/*.apk dist/SHA256SUMS --verify-tag --prerelease --title "BIN Free ${GITHUB_REF_NAME#bin-free-} | Beta" --notes-file releases/beta-notes.md

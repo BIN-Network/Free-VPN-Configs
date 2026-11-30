@@ -1,0 +1,13 @@
+{
+  "tag": "bin-free-03.02.36",
+  "version": "03.02.36",
+  "version_code": 30236,
+  "platform": "Android",
+  "minimum_android": "8.0",
+  "filename": "BIN-Free-03.02.36.apk",
+  "url": "https://api.master-business.ru/api/bin/download/03.02.36/apk",
+  "bytes": 80512027,
+  "sha256": "943e7b2593f2bb3e23348d937467844e8581b4261b61affed08da26e195f265b",
+  "channel": "beta",
+  "signing": "debug certificate"
+}

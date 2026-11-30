@@ -14,14 +14,14 @@ Supported catalog formats: **VLESS, VMess, Trojan, Shadowsocks and Hysteria2**. 
 
 ## Catalog
 
-> **Status: preparing the first public snapshot.** No subscription feed or beta APK has been released in this repository yet. The [machine-readable status](catalog/status.json) is the authoritative publication record.
+> **Status: preparing the first public snapshot.** The subscription feed is not published yet. The Android beta is available from the official download server. The [machine-readable status](catalog/status.json) is the authoritative publication record.
 
 | Resource | Purpose | Status |
 | --- | --- | --- |
 | [Catalog status](catalog/status.json) | Snapshot availability, counts and checksums | Available |
 | [Subscription formats](docs/subscriptions.md) | Import and format guide | Documented |
 | [Verification policy](docs/verification.md) | Eligibility, testing and freshness | Documented |
-| [BIN beta program](docs/testing.md) | Test scenarios and feedback | Preparing |
+| [BIN Free 03.02.36 beta](docs/testing.md) | Android download and test scenarios | Available |
 
 ## Verification
 
