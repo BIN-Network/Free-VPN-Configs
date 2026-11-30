@@ -39,6 +39,12 @@ We are open to collaboration on website and Android application development, bac
 
 For project inquiries, contact us through [Master Business](https://master-business.ru/).
 
+## Work with us
+
+BIN Network is open to collaboration on practical software projects: website and application development, API integrations, business process automation, and ongoing technical support. We discuss the scope and requirements before taking on a project.
+
+**[Discuss a project](https://github.com/BIN-Network/Free-VPN-Configs/issues/new?template=collaboration.yml)** · [Master Business](https://master-business.ru/)
+
 ## Participate
 
 - Report broken entries, compatibility problems or documentation errors using [Issues](https://github.com/BIN-Network/Free-VPN-Configs/issues/new/choose).

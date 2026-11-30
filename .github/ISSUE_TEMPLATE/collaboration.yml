@@ -1,0 +1,25 @@
+name: Collaboration / Сотрудничество
+description: Discuss a project or technical partnership.
+title: "[Collaboration] "
+body:
+  - type: markdown
+    attributes:
+      value: This issue is public. Describe the project without confidential information or personal contact details. Обращение публичное, не указывайте личные данные и закрытую информацию.
+  - type: dropdown
+    id: kind
+    attributes:
+      label: Project type / Направление
+      options:
+        - Website / Сайт
+        - Application / Приложение
+        - Integration or automation / Интеграция или автоматизация
+        - Technical support / Сопровождение
+        - Other / Другое
+    validations:
+      required: true
+  - type: textarea
+    id: scope
+    attributes:
+      label: Project goals / Задача и цели проекта
+    validations:
+      required: true
