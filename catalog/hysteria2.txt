@@ -1,1 +1,2 @@
-hysteria2://2394e300-ebf5-11f1-b313-1b16cabe5eff@apkaz-1.bosx.net:8444?sni=apkaz-1.bosx.net&security=tls
+hysteria2://2394e300-ebf5-11f1-b313-1b16cabe5eff@23.237.193.210:8444?sni=apkaz-1.bosx.net
+hysteria2://8ea3b839-a364-4402-992d-aa6b5d3d2166@48.102.214.165:4444?sni=fl3.edgeport.cloud
