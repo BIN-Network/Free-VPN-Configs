@@ -33,6 +33,12 @@ Help maintain BIN Network, develop the client and fund server infrastructure. Co
 
 **[Support BIN Network via YooMoney](https://yoomoney.ru/fundraise/1LSDLOSL4UP.261130)**
 
+## Collaboration
+
+We are open to collaboration on website and Android application development, backend services, API integrations, business process automation and ongoing technical support. We are also interested in partnerships on network software and testing.
+
+For project inquiries, contact us through [Master Business](https://master-business.ru/).
+
 ## Participate
 
 - Report broken entries, compatibility problems or documentation errors using [Issues](https://github.com/BIN-Network/Free-VPN-Configs/issues/new/choose).
