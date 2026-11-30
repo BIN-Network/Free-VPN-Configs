@@ -1,0 +1,22 @@
+name: Configuration issue
+description: Report a broken or incompatible public catalog entry.
+title: "[Catalog] "
+body:
+  - type: input
+    id: snapshot
+    attributes:
+      label: Snapshot date and catalog filename / Дата и файл каталога
+    validations:
+      required: true
+  - type: input
+    id: entry
+    attributes:
+      label: Entry number or identifier (no credentials) / Номер записи без ключей
+    validations:
+      required: true
+  - type: textarea
+    id: behavior
+    attributes:
+      label: Client, version, network type and observed error / Клиент, версия, сеть и ошибка
+    validations:
+      required: true

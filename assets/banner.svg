@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-labelledby="title desc">
+<title id="title">BIN Network</title><desc id="desc">Free VPN Configs · Public catalog and verification</desc>
+<defs><linearGradient id="bg" x2="1" y2="1"><stop stop-color="#08172c"/><stop offset="1" stop-color="#143e69"/></linearGradient><linearGradient id="line" x2="1" y2="1"><stop stop-color="#5abaff"/><stop offset="1" stop-color="#a4ebff"/></linearGradient></defs>
+<rect width="1200" height="300" rx="18" fill="url(#bg)"/>
+<g fill="none" stroke="#a9d8ff" opacity=".14"><path d="M804 20L990 150 1124 58M990 150L1150 246M804 20L828 270 990 150M828 270L1150 246"/><circle cx="990" cy="150" r="115"/><circle cx="990" cy="150" r="72"/></g>
+<g fill="#8bd4ff" opacity=".85"><circle cx="804" cy="20" r="4"/><circle cx="990" cy="150" r="6"/><circle cx="1124" cy="58" r="4"/><circle cx="1150" cy="246" r="4"/><circle cx="828" cy="270" r="4"/></g>
+<g fill="none" stroke="url(#line)" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"><path d="M72 83h52l22 24-22 24H72zM72 131h52l25 27-25 27H72z"/><path d="M170 83v102M195 185V83l60 102V83"/></g>
+<g font-family="Arial, Helvetica, sans-serif"><text x="298" y="126" font-size="57" font-weight="700" fill="#ffffff">BIN NETWORK</text><text x="300" y="177" font-size="30" fill="#b9ddf9">Free VPN Configs</text><text x="300" y="216" font-size="17" letter-spacing="3" fill="#81c6ef">PUBLIC CATALOG  /  NAAVI VERIFICATION</text></g>
+<rect x="70" y="255" width="190" height="3" rx="1.5" fill="#55b5ff"/>
+</svg>

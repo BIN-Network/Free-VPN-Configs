@@ -1,0 +1,23 @@
+name: BIN beta feedback
+description: Report a BIN test result or reproducible issue.
+title: "[BIN] "
+body:
+  - type: input
+    id: version
+    attributes:
+      label: App version and OS / Версия приложения и ОС
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce / Шаги воспроизведения
+    validations:
+      required: true
+  - type: textarea
+    id: result
+    attributes:
+      label: Expected and actual behavior / Ожидаемый и фактический результат
+      description: Remove private data and access credentials before submitting.
+    validations:
+      required: true

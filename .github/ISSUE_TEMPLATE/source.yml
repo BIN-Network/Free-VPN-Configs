@@ -1,0 +1,18 @@
+name: Source suggestion
+description: Suggest an authorized public configuration source.
+title: "[Source] "
+body:
+  - type: input
+    id: source
+    attributes:
+      label: Public project URL / Публичная ссылка на проект
+      description: Do not submit a private subscription URL.
+    validations:
+      required: true
+  - type: textarea
+    id: rights
+    attributes:
+      label: Redistribution permission / Разрешение на распространение
+      description: Link to the public license or provide non-sensitive permission information.
+    validations:
+      required: true
