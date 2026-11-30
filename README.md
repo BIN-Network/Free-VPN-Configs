@@ -27,6 +27,12 @@ Supported catalog formats: **VLESS, VMess, Trojan, Shadowsocks and Hysteria2**. 
 
 Configurations are published only after permission to redistribute and test evidence have been established. A successful connectivity test is not a guarantee of anonymity, safety or future availability. Never use an untrusted public proxy for sensitive traffic.
 
+## Support the project
+
+Help maintain BIN Network, develop the client and fund server infrastructure. Contributions are voluntary and do not unlock paid features.
+
+**[Support BIN Network via YooMoney](https://yoomoney.ru/fundraise/1LSDLOSL4UP.261130)**
+
 ## Participate
 
 - Report broken entries, compatibility problems or documentation errors using [Issues](https://github.com/BIN-Network/Free-VPN-Configs/issues/new/choose).
