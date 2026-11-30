@@ -1,5 +1,8 @@
 hysteria2://2394e300-ebf5-11f1-b313-1b16cabe5eff@23.237.193.210:8444?sni=apkaz-1.bosx.net&alpn=h3
 hysteria2://2394e300-ebf5-11f1-b313-1b16cabe5eff@66.90.110.84:48263?sni=c6ytl9iep497.bosfiles.net
+hysteria2://2394e300-ebf5-11f1-b313-1b16cabe5eff@66.90.110.84:48263?sni=c6ytl9iep497.bosfiles.net&alpn=h3
+hysteria2://2394e300-ebf5-11f1-b313-1b16cabe5eff@apkaz-1.bosx.net:8444?sni=apkaz-1.bosx.net
+hysteria2://2394e300-ebf5-11f1-b313-1b16cabe5eff@apkaz-1.bosx.net:8444?sni=apkaz-1.bosx.net&security=tls
 hysteria2://2394e300-ebf5-11f1-b313-1b16cabe5eff@c6ytl9iep497.bosfiles.net:48263?security=tls&sni=c6ytl9iep497.bosfiles.net&alpn=h3&insecure=0
 hysteria2://2394e300-ebf5-11f1-b313-1b16cabe5eff@c6ytl9iep497.bosfiles.net:48263?sni=c6ytl9iep497.bosfiles.net&security=tls
 hysteria2://4d6b5782-4098-4a35-9033-91fee1d187a3@212.116.234.120:443?sni=cdn.stream-cdn.ru
