@@ -8,7 +8,7 @@
       "path": "hysteria2.txt",
       "protocol": "hysteria2",
       "count": 14,
-      "sha256": "4918b9181d21f7c5de7caefb101937e88fe73e5f9a34f5e3d9ae299c7b89155d"
+      "sha256": "94fb9cd5777e8f085dd877ef26abb1207e16ed8e9a33c4920bb319c2818b8c49"
     },
     {
       "path": "shadowsocks.txt",
@@ -33,6 +33,6 @@
   "combined": {
     "path": "all.txt",
     "count": 38,
-    "sha256": "43f601a33c0c86abf5fb66ba202c6f2a5df9df0799d0226e1f1143cb41ab1453"
+    "sha256": "997b9a1544e179da0a6f95ebbb3951c76c03d3f09c4ffe6ab046197b97c45221"
   }
 }
