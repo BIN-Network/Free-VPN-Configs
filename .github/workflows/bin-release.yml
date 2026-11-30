@@ -1,4 +1,4 @@
-name: BIN beta release
+name: BIN release
 on:
   push:
     tags:
@@ -21,4 +21,4 @@ jobs:
         shell: bash
         run: |
           set -euo pipefail
-          gh release create "${GITHUB_REF_NAME}" dist/*.apk dist/SHA256SUMS --verify-tag --prerelease --title "BIN Free ${GITHUB_REF_NAME#bin-free-} | Beta" --notes-file releases/beta-notes.md
+          gh release create "${GITHUB_REF_NAME}" dist/*.apk dist/SHA256SUMS --verify-tag --title "BIN Free ${GITHUB_REF_NAME#bin-free-}" --notes-file releases/beta-notes.md

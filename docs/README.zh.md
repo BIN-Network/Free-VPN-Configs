@@ -7,9 +7,9 @@ BIN Network 提供经过 NAAVI 测试的公开 VPN 和代理配置目录。目�
 - [订阅目录](../catalog/README.md)
 - [状态与校验值](../catalog/status.json)
 - [客户端使用说明](clients.md)
-- [BIN Free Android 测试版](https://github.com/BIN-Network/Free-VPN-Configs/releases)
+- [BIN Free Android 版](https://github.com/BIN-Network/Free-VPN-Configs/releases/latest)
 - [问题反馈](https://github.com/BIN-Network/Free-VPN-Configs/issues/new/choose)
 
-请在导入前检查有效期。公开代理的可用性和隐私无法保证。测试版采用调试签名，不是正式稳定版本。
+请在导入前检查有效期。公开代理的可用性和隐私无法保证。安装包使用正式发布证书签名，SHA-256 校验值见发布说明。
 
 如果项目对你有帮助，欢迎在 GitHub 上添加 Star。

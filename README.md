@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  <a href="docs/README.ru.md">Русский</a> · <a href="docs/README.zh.md">中文</a> · <a href="docs/README.fa.md">فارسی</a> · <a href="#catalog">Catalog</a> · <a href="docs/testing.md">Beta testing</a> · <a href="docs/verification.md">Verification</a> · <a href="https://github.com/BIN-Network/Free-VPN-Configs/issues">Feedback</a>
+  <a href="docs/README.ru.md">Русский</a> · <a href="docs/README.zh.md">中文</a> · <a href="docs/README.fa.md">فارسی</a> · <a href="#catalog">Catalog</a> · <a href="docs/testing.md">Android app</a> · <a href="docs/verification.md">Verification</a> · <a href="https://github.com/BIN-Network/Free-VPN-Configs/issues">Feedback</a>
 </p>
 
 # Free VPN Configs
@@ -27,11 +27,11 @@ Oldest verification: `2026-11-30T09:26:35.013272Z` · Earliest expiry: `2026-11-
 | [Catalog status](catalog/status.json) | Snapshot availability, counts and checksums | Available |
 | [Subscription formats](docs/subscriptions.md) | Import and format guide | Documented |
 | [Verification policy](docs/verification.md) | Eligibility, testing and freshness | Documented |
-| [BIN Free 03.02.36 beta](docs/testing.md) | Android download and test scenarios | Available |
+| [BIN Free 03.02.36](docs/testing.md) | Android app: download and feedback | Available |
 
 ## Quick start
 
-[Download BIN Free beta](https://github.com/BIN-Network/Free-VPN-Configs/releases) · [Client setup](docs/clients.md) · [Join beta testing](docs/testing.md).
+[Download BIN Free for Android](https://github.com/BIN-Network/Free-VPN-Configs/releases/latest) · [Client setup](docs/clients.md) · [Feedback and testing](docs/testing.md).
 
 If the catalog is useful, consider starring the repository on GitHub.
 
@@ -44,12 +44,6 @@ Configurations are matched to public source files with repository license notice
 Help maintain BIN Network, develop the client and fund server infrastructure. Contributions are voluntary and do not unlock paid features.
 
 **[Support BIN Network via YooMoney](https://yoomoney.ru/fundraise/1LSDLOSL4UP.261130)**
-
-## Work with us
-
-BIN Network is open to collaboration on practical software projects: website and application development, API integrations, business process automation, and ongoing technical support. We discuss the scope and requirements before taking on a project.
-
-**[Discuss a project](https://github.com/BIN-Network/Free-VPN-Configs/issues/new?template=collaboration.yml)** · [Master Business](https://master-business.ru/)
 
 ## Participate
 
