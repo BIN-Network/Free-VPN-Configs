@@ -23,15 +23,7 @@ Supported catalog formats: **VLESS, VMess, Trojan, Shadowsocks and Hysteria2**. 
 | [Verification policy](docs/verification.md) | Eligibility, testing and freshness | Documented |
 | [BIN beta program](docs/testing.md) | Test scenarios and feedback | Preparing |
 
-## How it works
-
-```mermaid
-flowchart LR
-    A["Authorized sources"] --> B["NAAVI verification"]
-    B --> C["Redistribution review"]
-    C --> D["Public snapshot"]
-    D --> E["Compatible clients / BIN"]
-```
+## Verification
 
 Configurations are published only after permission to redistribute and test evidence have been established. A successful connectivity test is not a guarantee of anonymity, safety or future availability. Never use an untrusted public proxy for sensitive traffic.
 
