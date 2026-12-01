@@ -1,9 +1,7 @@
 hysteria2://336501b6-51d2-11ee-a993-f23c9164ca5d@d16ed1e3-tpneo0-uaf248-1c9em.hk3.hyhuawei.com:443?sni=d16ed1e3-tpneo0-uaf248-1c9em.hk3.hyhuawei.com#BIN%20%E2%9C%93%20verified%2001.12%2014%3A28%20UTC%20%C2%B7%20HY2%207
-hysteria2://861726bb-c61a-b0e0-99fa-5ddfdcf21902@116.48.34.227:443?sni=e970bbdd-tpneo0-ttxkqc-e06r.hk3.hyhuawei.com#BIN%20%E2%9C%93%20verified%2001.12%2013%3A58%20UTC%20%C2%B7%20HY2%2011
-hysteria2://89a4df1a-9b59-42e9-8dea-f859b0161d29@w2y31bt.codyone.ru:443?sni=w2y31bt.codyone.ru#BIN%20%E2%9C%93%20verified%2001.12%2014%3A08%20UTC%20%C2%B7%20HY2%2010
 hysteria2://96c798f6-4645-11ee-b8a1-f23c9164ca5d@116.48.34.227:443?sni=479c54e2-tpneo0-u10a65-1os43.hk3.hyhuawei.com#BIN%20%E2%9C%93%20verified%2001.12%2014%3A27%20UTC%20%C2%B7%20HY2%208
 hysteria2://9bfd0dde-957e-11ec-a8bf-f23c91cfbbc9@116.48.34.227:443?sni=3e40c275-tpneo0-ttyyk7-1h0r9.hk3.hyhuawei.com#BIN%20%E2%9C%93%20verified%2001.12%2014%3A19%20UTC%20%C2%B7%20HY2%209
-hysteria2://alvin9999.com@quick.634570.xyz:34567?security=tls&insecure=0&sni=quick.634570.xyz#BIN%20%E2%9C%93%20verified%2001.12%2014%3A59%20UTC%20%C2%B7%20HY2%201
+hysteria2://alvin9999.com@quick.634570.xyz:34567?security=tls&insecure=0&sni=quick.634570.xyz#BIN%20%E2%9C%93%20verified%2001.12%2015%3A06%20UTC%20%C2%B7%20HY2%201
 hysteria2://alvin9999.com@quick.634570.xyz:34567?sni=quick.634570.xyz#BIN%20%E2%9C%93%20verified%2001.12%2014%3A38%20UTC%20%C2%B7%20HY2%205
 hysteria2://f282112b-3220-4b07-8d93-fffc35b73e74@50.7.176.238:8444?sni=adam-net3.neurokits.online#BIN%20%E2%9C%93%20verified%2001.12%2014%3A56%20UTC%20%C2%B7%20HY2%202
 hysteria2://f282112b-3220-4b07-8d93-fffc35b73e74@50.7.177.114:8444?sni=adam-net3.neurokits.online#BIN%20%E2%9C%93%20verified%2001.12%2014%3A56%20UTC%20%C2%B7%20HY2%203
