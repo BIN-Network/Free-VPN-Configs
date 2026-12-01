@@ -1,1 +1,2 @@
-trojan://ac6VNrnVracd@scholastic.com:2053?sni=rayan22-bkpvo0kr-t3.rayan-22.workers.dev&type=ws#BIN%20%E2%9C%93%20verified%2001.12%2003%3A36%20UTC%20%C2%B7%20Trojan%201
+trojan://963A4918-A630-29DA-A873-093CDF8AD784@5.175.236.4:443?security=tls&sni=dry-snowflake-b29f.vpnetwork3567.workers.dev&alpn=http%2F1.1&type=ws&host=dry-snowflake-b29f.vpnetwork3567.workers.dev&path=%2F&fp=qq#BIN%20%E2%9C%93%20verified%2001.12%2003%3A52%20UTC%20%C2%B7%20Trojan%201
+trojan://ac6VNrnVracd@scholastic.com:2053?sni=rayan22-bkpvo0kr-t3.rayan-22.workers.dev&type=ws#BIN%20%E2%9C%93%20verified%2001.12%2003%3A36%20UTC%20%C2%B7%20Trojan%202
