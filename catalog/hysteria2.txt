@@ -1,1 +1,0 @@
-hysteria2://0abd5d38-fdf1-11ed-bade-f23c91369f2d@ec082aa2-tlsio0-txkkcl-1fli7.hk3.hyhuawei.com:443?sni=ec082aa2-tlsio0-txkkcl-1fli7.hk3.hyhuawei.com&security=tls#BIN%20%E2%9C%93%20verified%2002.12%2015%3A06%20UTC%20%C2%B7%20HY2%201
