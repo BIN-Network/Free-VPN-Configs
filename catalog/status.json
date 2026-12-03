@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "state": "published",
-  "snapshot_at": "2026-12-03T16:04:05.731016Z",
+  "snapshot_at": "2026-12-03T16:22:52.993683Z",
   "total_configs": 35,
   "files": [
     {
@@ -14,13 +14,13 @@
       "path": "vless.txt",
       "protocol": "vless",
       "count": 34,
-      "sha256": "a2181af82323f0f89262fcba4bb2ada864184d90cff1bb5c486bec0846930cc4"
+      "sha256": "bdd39309a3244f7e13d746d32b61ca1bfcdeaac4527430ec9cb53f3639d4206b"
     }
   ],
-  "valid_until": "2026-12-03T18:04:05.743536Z",
+  "valid_until": "2026-12-03T18:15:59.053584Z",
   "combined": {
     "path": "all.txt",
     "count": 35,
-    "sha256": "69d6d548015e212d54c65f4a97ec2c9c5a564bc41f517f87489fa371a3cc5ee7"
+    "sha256": "6182fecae50e7d5813071ae86f3d6694a6178b9aca32856f463d7093108befd8"
   }
 }
