@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
   "state": "published",
-  "snapshot_at": "2026-12-03T15:44:58.260187Z",
-  "total_configs": 34,
+  "snapshot_at": "2026-12-03T16:04:05.731016Z",
+  "total_configs": 35,
   "files": [
     {
       "path": "trojan.txt",
@@ -13,14 +13,14 @@
     {
       "path": "vless.txt",
       "protocol": "vless",
-      "count": 33,
-      "sha256": "f14b1b7049461bf86cbaf9911bf8c40b9d2365eb79d7377d9105fc5444226976"
+      "count": 34,
+      "sha256": "a2181af82323f0f89262fcba4bb2ada864184d90cff1bb5c486bec0846930cc4"
     }
   ],
-  "valid_until": "2026-12-03T17:45:01.612112Z",
+  "valid_until": "2026-12-03T18:04:05.743536Z",
   "combined": {
     "path": "all.txt",
-    "count": 34,
-    "sha256": "7e5a955814d0041fb07560c08e190d418211068550222278121cf3a1188e62bb"
+    "count": 35,
+    "sha256": "69d6d548015e212d54c65f4a97ec2c9c5a564bc41f517f87489fa371a3cc5ee7"
   }
 }
