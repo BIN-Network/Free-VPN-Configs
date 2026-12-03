@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
   "state": "published",
-  "snapshot_at": "2026-12-03T10:59:24.651160Z",
-  "total_configs": 53,
+  "snapshot_at": "2026-12-03T11:19:14.568335Z",
+  "total_configs": 52,
   "files": [
     {
       "path": "hysteria2.txt",
@@ -13,14 +13,14 @@
     {
       "path": "vless.txt",
       "protocol": "vless",
-      "count": 52,
-      "sha256": "7a86533f1a99a360100c13f36ac73f07b94e1a88b15b19d7641defa3bb81f2ae"
+      "count": 51,
+      "sha256": "02bb93d5866fda80b09194fe5e6753cd884f9cfa57a20537f2f162620f268a7c"
     }
   ],
-  "valid_until": "2026-12-03T12:56:07.107044Z",
+  "valid_until": "2026-12-03T13:06:35.288240Z",
   "combined": {
     "path": "all.txt",
-    "count": 53,
-    "sha256": "48b9e0575e7b49c0b6d3faf0a6a58b0a55558afd962fe1e38029b3f4a71757bd"
+    "count": 52,
+    "sha256": "3406ba2306c429e0cf5c870476966d6d5a342ff36da7ef151c746c2f1a022a79"
   }
 }
