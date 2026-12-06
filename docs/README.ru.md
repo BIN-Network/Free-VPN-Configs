@@ -15,9 +15,9 @@
 Если проект полезен, поставьте звезду на GitHub.
 
 <!-- catalog-summary:start -->
-**В каталоге: 147 конфигураций** · [Все протоколы](https://raw.githubusercontent.com/BIN-Network/Free-VPN-Configs/main/catalog/all.txt) · [По протоколам](../catalog/README.md)
+**В каталоге: 133 конфигураций** · [Все протоколы](https://raw.githubusercontent.com/BIN-Network/Free-VPN-Configs/main/catalog/all.txt) · [По протоколам](../catalog/README.md)
 
-Самая ранняя проверка: `2026-12-06T05:18:23.468919Z` · Ближайшее истечение: `2026-12-06T07:09:06.834172Z`.
+Самая ранняя проверка: `2026-12-06T05:37:28.193145Z` · Ближайшее истечение: `2026-12-06T07:27:57.471738Z`.
 <!-- catalog-summary:end -->
 
 ## Как устроен проект
