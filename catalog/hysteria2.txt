@@ -1,5 +1,10 @@
-hysteria2://7bbd84ef-dec8-43d2-9908-2ce136a5fac0@217.60.190.43:443?sni=res.d3x7.biz&fp=firefox#BIN%20%E2%9C%93%20verified%2006.12%2022%3A09%20UTC%20%C2%B7%20HY2%204
-hysteria2://96c05d38-f509-4968-8970-4a11918983ec@fi-reserv.alderfield.apruxdomain.xyz:443?sni=fi-reserv.alderfield.apruxdomain.xyz&security=tls#BIN%20%E2%9C%93%20verified%2006.12%2022%3A29%20UTC%20%C2%B7%20HY2%201
-hysteria2://e2deb670-12ed-400b-b962-a8d7bedc4c25@31.77.158.10:5442?sni=fi.stopurban.ru#BIN%20%E2%9C%93%20verified%2006.12%2022%3A09%20UTC%20%C2%B7%20HY2%205
-hysteria2://e2deb670-12ed-400b-b962-a8d7bedc4c25@31.77.158.10:5442?sni=fi.stopurban.ru&alpn=h3#BIN%20%E2%9C%93%20verified%2006.12%2022%3A10%20UTC%20%C2%B7%20HY2%203
-hysteria2://e2deb670-12ed-400b-b962-a8d7bedc4c25@de2.stopurban.ru:5442?alpn=h3&security=tls&sni=fi.stopurban.ru#BIN%20%E2%9C%93%20verified%2006.12%2022%3A19%20UTC%20%C2%B7%20HY2%202
+hy2://96c05d38-f509-4968-8970-4a11918983ec@48.102.142.245:443?security=tls&sni=fi-reserv.alderfield.apruxdomain.xyz#BIN%20%E2%9C%93%20verified%2006.12%2022%3A48%20UTC%20%C2%B7%20HY2%205
+hysteria2://26a4d668-904e-4fe9-874c-66860c593549@48.102.142.245:443?sni=fi-reserv.alderfield.apruxdomain.xyz#BIN%20%E2%9C%93%20verified%2006.12%2022%3A48%20UTC%20%C2%B7%20HY2%204
+hysteria2://26a4d668-904e-4fe9-874c-66860c593549@48.102.142.245:443?sni=fi-reserv.alderfield.apruxdomain.xyz&fp=firefox#BIN%20%E2%9C%93%20verified%2006.12%2022%3A56%20UTC%20%C2%B7%20HY2%202
+hysteria2://26a4d668-904e-4fe9-874c-66860c593549@48.102.142.245:443?sni=fi-reserv.alderfield.apruxdomain.xyz&fp=firefox&alpn=h3#BIN%20%E2%9C%93%20verified%2006.12%2022%3A49%20UTC%20%C2%B7%20HY2%203
+hysteria2://7bbd84ef-dec8-43d2-9908-2ce136a5fac0@217.60.190.43:443?sni=res.d3x7.biz&fp=firefox#BIN%20%E2%9C%93%20verified%2006.12%2022%3A46%20UTC%20%C2%B7%20HY2%207
+hysteria2://96c05d38-f509-4968-8970-4a11918983ec@48.102.142.245:443?sni=fi-reserv.alderfield.apruxdomain.xyz&alpn=h3#BIN%20%E2%9C%93%20verified%2006.12%2022%3A39%20UTC%20%C2%B7%20HY2%209
+hysteria2://96c05d38-f509-4968-8970-4a11918983ec@fi-reserv.alderfield.apruxdomain.xyz:443?sni=fi-reserv.alderfield.apruxdomain.xyz&security=tls#BIN%20%E2%9C%93%20verified%2006.12%2022%3A47%20UTC%20%C2%B7%20HY2%206
+hysteria2://e2deb670-12ed-400b-b962-a8d7bedc4c25@31.77.158.10:5442?sni=fi.stopurban.ru#BIN%20%E2%9C%93%20verified%2006.12%2022%3A09%20UTC%20%C2%B7%20HY2%2010
+hysteria2://e2deb670-12ed-400b-b962-a8d7bedc4c25@31.77.158.10:5442?sni=fi.stopurban.ru&alpn=h3#BIN%20%E2%9C%93%20verified%2006.12%2022%3A43%20UTC%20%C2%B7%20HY2%208
+hysteria2://e2deb670-12ed-400b-b962-a8d7bedc4c25@de2.stopurban.ru:5442?alpn=h3&security=tls&sni=fi.stopurban.ru#BIN%20%E2%9C%93%20verified%2006.12%2022%3A57%20UTC%20%C2%B7%20HY2%201
