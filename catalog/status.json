@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
   "state": "published",
-  "snapshot_at": "2026-12-06T15:59:06.544734Z",
-  "total_configs": 17,
+  "snapshot_at": "2026-12-06T16:38:05.471250Z",
+  "total_configs": 15,
   "files": [
     {
       "path": "shadowsocks.txt",
@@ -13,14 +13,14 @@
     {
       "path": "vless.txt",
       "protocol": "vless",
-      "count": 16,
-      "sha256": "5a895e7cb55a366d1d057aac5548f08447363477a578dcb825f66d46edd8dd57"
+      "count": 14,
+      "sha256": "d565a07b16eb3539e9f550171f7a45b32be124f2539899039ab4819bcc46bff7"
     }
   ],
-  "valid_until": "2026-12-06T17:50:23.274342Z",
+  "valid_until": "2026-12-06T18:07:26.867271Z",
   "combined": {
     "path": "all.txt",
-    "count": 17,
-    "sha256": "baad6ad9b0b2f0bcf7dc3b725fee94967b10365dc6cc64fccbfb64ec5d3755fe"
+    "count": 15,
+    "sha256": "142df6aead0cde6cf121ea3a35b4999dd56be61ece679c70dc0829502bc13621"
   }
 }
