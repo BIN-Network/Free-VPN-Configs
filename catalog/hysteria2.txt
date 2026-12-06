@@ -1,3 +1,5 @@
-hysteria2://1601f6a5-bebb-4287-b65f-d7f118a58c44@132.243.229.119:443?sni=pl.norrbitch.pro#BIN%20%E2%9C%93%20verified%2006.12%2018%3A50%20UTC%20%C2%B7%20HY2%203
-hysteria2://7bec37a1-2fdf-4879-9a72-06b6c144e143@31.220.5.57:443?sni=31-220-5-57.sslip.io#BIN%20%E2%9C%93%20verified%2006.12%2018%3A54%20UTC%20%C2%B7%20HY2%201
-hysteria2://e2deb670-12ed-400b-b962-a8d7bedc4c25@31.77.158.10:5442?sni=fi.stopurban.ru#BIN%20%E2%9C%93%20verified%2006.12%2018%3A54%20UTC%20%C2%B7%20HY2%202
+hysteria2://1601f6a5-bebb-4287-b65f-d7f118a58c44@132.243.229.119:443?sni=pl.norrbitch.pro#BIN%20%E2%9C%93%20verified%2006.12%2019%3A29%20UTC%20%C2%B7%20HY2%202
+hysteria2://7bbd84ef-dec8-43d2-9908-2ce136a5fac0@217.60.190.43:443?sni=res.d3x7.biz&fp=firefox#BIN%20%E2%9C%93%20verified%2006.12%2019%3A27%20UTC%20%C2%B7%20HY2%203
+hysteria2://7bec37a1-2fdf-4879-9a72-06b6c144e143@31.220.5.57:443?sni=31-220-5-57.sslip.io#BIN%20%E2%9C%93%20verified%2006.12%2018%3A54%20UTC%20%C2%B7%20HY2%204
+hysteria2://e2deb670-12ed-400b-b962-a8d7bedc4c25@31.77.158.10:5442?sni=fi.stopurban.ru#BIN%20%E2%9C%93%20verified%2006.12%2018%3A54%20UTC%20%C2%B7%20HY2%205
+hysteria2://e2deb670-12ed-400b-b962-a8d7bedc4c25@de2.stopurban.ru:5442?alpn=h3&security=tls&sni=fi.stopurban.ru#BIN%20%E2%9C%93%20verified%2006.12%2019%3A37%20UTC%20%C2%B7%20HY2%201
