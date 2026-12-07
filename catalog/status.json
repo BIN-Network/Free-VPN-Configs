@@ -1,26 +1,26 @@
 {
   "schema_version": 1,
   "state": "published",
-  "snapshot_at": "2026-12-07T19:40:29.266753Z",
+  "snapshot_at": "2026-12-07T19:59:50.056714Z",
   "total_configs": 23,
   "files": [
     {
       "path": "shadowsocks.txt",
       "protocol": "shadowsocks",
-      "count": 4,
-      "sha256": "743a1d19bd9ff928ef4076415a90652f2930754a1b0d0f9663f771679f77b2d3"
+      "count": 3,
+      "sha256": "b2bacecddc7238504196d5d9d093f5a0cdebd508e6b2c4ccf8cbd55fda1e7556"
     },
     {
       "path": "vless.txt",
       "protocol": "vless",
-      "count": 19,
-      "sha256": "ca508c1023d36866523522bfcde968ca137fda81dd31eb5425b54a709e8cfb22"
+      "count": 20,
+      "sha256": "546d91fe72ee831bc83fc3d73f525b380b2af2e1d1779dc8668385f847c9a769"
     }
   ],
-  "valid_until": "2026-12-07T21:40:29.284427Z",
+  "valid_until": "2026-12-07T21:50:29.178492Z",
   "combined": {
     "path": "all.txt",
     "count": 23,
-    "sha256": "35fa7651c8d53ae1ef4f6a7e570223869846344360f499cad89357559cb5d683"
+    "sha256": "4f9adfe6f5013b9556dce280326e74ae6bde308e48e929a5618e91497388b597"
   }
 }
