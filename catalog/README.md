@@ -3,12 +3,12 @@
 Refresh: every 20 minutes. Verification and expiry are recorded in [status.json](status.json).
 Обновление каждые 20 минут. Время проверки и срок действия указаны в [status.json](status.json).
 
-**[All protocols / Все протоколы](https://raw.githubusercontent.com/BIN-Network/Free-VPN-Configs/main/catalog/all.txt)** · 17
+**[All protocols / Все протоколы](https://raw.githubusercontent.com/BIN-Network/Free-VPN-Configs/main/catalog/all.txt)** · 13
 
 | Protocol / Протокол | Entries | Raw URL |
 | --- | ---: | --- |
 | `Hysteria2` | 1 | [RAW](https://raw.githubusercontent.com/BIN-Network/Free-VPN-Configs/main/catalog/hysteria2.txt) |
-| `VLESS` | 15 | [RAW](https://raw.githubusercontent.com/BIN-Network/Free-VPN-Configs/main/catalog/vless.txt) |
+| `VLESS` | 11 | [RAW](https://raw.githubusercontent.com/BIN-Network/Free-VPN-Configs/main/catalog/vless.txt) |
 | `VMess` | 1 | [RAW](https://raw.githubusercontent.com/BIN-Network/Free-VPN-Configs/main/catalog/vmess.txt) |
 
 [Client guide / Инструкция](../docs/clients.md)
