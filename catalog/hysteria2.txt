@@ -1,1 +1,0 @@
-hysteria2://b2c6384c-f63d-11ec-b1b3-f23c91cfbbc9@1bae1871-tmm5c0-tpsg94-1jbj0.hk3.hyhuawei.com:443?sni=1bae1871-tmm5c0-tpsg94-1jbj0.hk3.hyhuawei.com#BIN%20%E2%9C%93%20verified%2010.12%2015%3A07%20UTC%20%C2%B7%20HY2%201
