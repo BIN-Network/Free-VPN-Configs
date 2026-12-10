@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
   "state": "published",
-  "snapshot_at": "2026-12-10T16:42:15.735700Z",
-  "total_configs": 29,
+  "snapshot_at": "2026-12-10T17:02:09.051930Z",
+  "total_configs": 28,
   "files": [
     {
       "path": "hysteria2.txt",
@@ -14,13 +14,19 @@
       "path": "shadowsocks.txt",
       "protocol": "shadowsocks",
       "count": 7,
-      "sha256": "eae76917e24a408a2a3eba6508d13c61b24dd62874834dc73a9443f0cecf356c"
+      "sha256": "2de281f2d7cc47bc0f110a24248eb9a344a4b536e831628dcb4f69d349841592"
+    },
+    {
+      "path": "trojan.txt",
+      "protocol": "trojan",
+      "count": 1,
+      "sha256": "7fe1411be4d4349ec01323e3ce926837b3ad972429713e6964ded6710eef6dee"
     },
     {
       "path": "vless.txt",
       "protocol": "vless",
-      "count": 20,
-      "sha256": "610f42b709da678e8118856230618f725d062eab8cb0ab119e61e1de9a8c8e17"
+      "count": 18,
+      "sha256": "b75f8e2d9fb2ce3c6a8972bd674b68a7ff2c391d2e719c8ee1138fb6475b87b7"
     },
     {
       "path": "vmess.txt",
@@ -29,10 +35,10 @@
       "sha256": "896c6b3cf26150224904a90d8d81dd1e02a280986b0fc14a868832385f49e6b4"
     }
   ],
-  "valid_until": "2026-12-10T18:42:26.100343Z",
+  "valid_until": "2026-12-10T19:02:15.606957Z",
   "combined": {
     "path": "all.txt",
-    "count": 29,
-    "sha256": "e1590cf1e2f8a98bb4a5678858535080015eff54ee37e6fc157834e686400b58"
+    "count": 28,
+    "sha256": "2876029b0a18e962cf008a681d062f471d45da3bf999b1daf06694b625160fe8"
   }
 }
