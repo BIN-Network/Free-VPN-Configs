@@ -1,4 +1,1 @@
-trojan://1d14c4c5-43b9-4983-bf08-fa3e96e81834@v1us9.stablenode.cloud:24413?allowInsecure=0&fp=edge#BIN%20%E2%9C%93%20verified%2011.12%2020%3A57%20UTC%20%C2%B7%20Trojan%203
-trojan://6e40635c-401c-4f8b-9075-a27168844247@v1us9.stablenode.cloud:24421?allowInsecure=0&fp=qq#BIN%20%E2%9C%93%20verified%2011.12%2020%3A57%20UTC%20%C2%B7%20Trojan%204
-trojan://7618568b-ef60-4157-a192-1bc18a8932a7@v1us9.stablenode.cloud:24422?allowInsecure=0&fp=qq#BIN%20%E2%9C%93%20verified%2011.12%2020%3A58%20UTC%20%C2%B7%20Trojan%202
-trojan://88eeacb0-9bdd-4621-9ef8-74087dea7476@de01.node.qixi.best:443?type=ws&path=%2Fdownload&host=de01.node.qixi.best&security=tls&sni=de01.node.qixi.best&fp=firefox#BIN%20%E2%9C%93%20verified%2011.12%2021%3A33%20UTC%20%C2%B7%20Trojan%201
+trojan://88eeacb0-9bdd-4621-9ef8-74087dea7476@de01.node.qixi.best:443?type=ws&path=%2Fdownload&host=de01.node.qixi.best&security=tls&sni=de01.node.qixi.best&fp=firefox#BIN%20%E2%9C%93%20verified%2011.12%2021%3A50%20UTC%20%C2%B7%20Trojan%201
