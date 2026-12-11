@@ -27,11 +27,11 @@ Oldest verification: `2026-12-11T08:38:48.097572Z` · Earliest expiry: `2026-12-
 | [Catalog status](catalog/status.json) | Snapshot availability, counts and checksums | Available |
 | [Subscription formats](docs/subscriptions.md) | Import and format guide | Documented |
 | [Verification policy](docs/verification.md) | Eligibility, testing and freshness | Documented |
-| [BIN Free 03.02.36](docs/testing.md) | Android app: download and feedback | Available |
+| [BIN Free 03.02.86](docs/testing.md) | Android app: download and feedback | Available |
 
 ## Quick start
 
-[Download BIN Free for Android](https://github.com/BIN-Network/Free-VPN-Configs/releases/latest) · [Client setup](docs/clients.md) · [Feedback and testing](docs/testing.md).
+[Download BIN Free for Android](https://github.com/BIN-Network/Free-VPN-Configs/releases/tag/bin-free-03.02.86) · [Client setup](docs/clients.md) · [Feedback and testing](docs/testing.md).
 
 If the catalog is useful, consider starring the repository on GitHub.
 

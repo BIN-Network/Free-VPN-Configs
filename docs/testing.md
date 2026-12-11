@@ -1,6 +1,6 @@
 # BIN Free for Android / BIN Free для Android
 
-**BIN Free 03.02.36 (30236)** — Android 8.0+. [Download APK](https://github.com/BIN-Network/Free-VPN-Configs/releases/latest) · [SHA-256 and metadata](../releases/beta.json). Signed with the BIN release certificate (SHA-256 `c5aced97…331a52`); updates install over the previous version.
+**BIN Free 03.02.86 (30286)** — Android 8.0+. [Download APK](https://github.com/BIN-Network/Free-VPN-Configs/releases/latest) · [SHA-256 and metadata](../releases/beta.json). Signed with the BIN release certificate (SHA-256 `c5aced97…331a52`); updates install over the previous version.
 
 ## Test scenarios
 
@@ -19,4 +19,4 @@ Do not upload credentials, private subscription URLs, full IP addresses tied to 
 
 ## По-русски
 
-[Скачать BIN Free 03.02.36](https://github.com/BIN-Network/Free-VPN-Configs/releases/latest) для Android 8.0 и новее. Сборка подписана релизным сертификатом BIN. Проверяйте подключение, переключение сетей, стабильность, импорт подписки и интерфейс. Указывайте версию приложения, ОС, тип сети и шаги воспроизведения. Личные данные, токены и частные подписки не прикладывайте.
+[Скачать BIN Free 03.02.86](https://github.com/BIN-Network/Free-VPN-Configs/releases/latest) для Android 8.0 и новее. Сборка подписана релизным сертификатом BIN. Проверяйте подключение, переключение сетей, стабильность, импорт подписки и интерфейс. Указывайте версию приложения, ОС, тип сети и шаги воспроизведения. Личные данные, токены и частные подписки не прикладывайте.
