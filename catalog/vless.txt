@@ -1,2 +1,1 @@
-vless://8344360f-0349-4784-a19f-33fd92e89389@172.67.192.112:443?encryption=none&security=tls&serviceName=v3-direct&sni=sync.2ml.bid&type=grpc&fp=edge#BIN%20%E2%9C%93%20verified%2011.12%2013%3A54%20UTC%20%C2%B7%20VLESS%201
-vless://d36ca542-8d5b-4ad8-9fd3-c041336a9dda@179.254.174.168:443?flow=xtls-rprx-vision&security=reality&sni=b-3.anarabdulaev.com&fp=firefox&pbk=10pHPLYoqUmpcLRoTbEYCuGuMxTW4_WBfOPsslZMmEA&sid=cab55e3e#BIN%20%E2%9C%93%20verified%2011.12%2013%3A50%20UTC%20%C2%B7%20VLESS%202
+vless://8344360f-0349-4784-a19f-33fd92e89389@172.67.192.112:443?encryption=none&security=tls&serviceName=v3-direct&sni=sync.2ml.bid&type=grpc&fp=edge#BIN%20%E2%9C%93%20verified%2011.12%2014%3A54%20UTC%20%C2%B7%20VLESS%201
