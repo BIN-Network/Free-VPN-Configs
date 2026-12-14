@@ -7,7 +7,8 @@ Refresh: every 20 minutes. Verification and expiry are recorded in [status.json]
 
 | Protocol / Протокол | Entries | Raw URL |
 | --- | ---: | --- |
-| `Shadowsocks` | 15 | [RAW](https://raw.githubusercontent.com/BIN-Network/Free-VPN-Configs/main/catalog/shadowsocks.txt) |
-| `VLESS` | 1 | [RAW](https://raw.githubusercontent.com/BIN-Network/Free-VPN-Configs/main/catalog/vless.txt) |
+| `Hysteria2` | 1 | [RAW](https://raw.githubusercontent.com/BIN-Network/Free-VPN-Configs/main/catalog/hysteria2.txt) |
+| `Shadowsocks` | 13 | [RAW](https://raw.githubusercontent.com/BIN-Network/Free-VPN-Configs/main/catalog/shadowsocks.txt) |
+| `VLESS` | 2 | [RAW](https://raw.githubusercontent.com/BIN-Network/Free-VPN-Configs/main/catalog/vless.txt) |
 
 [Client guide / Инструкция](../docs/clients.md)
