@@ -1,1 +1,1 @@
-trojan://SvCfTrojanbcdd0a945ddc@proxy.csctvawtfagent.com:443?security=tls&sni=proxy.csctvawtfagent.com&fp=chrome&type=ws&host=proxy.csctvawtfagent.com&path=%2Ftrojan-cf#BIN%20%E2%9C%93%20verified%2014.12%2009%3A11%20UTC%20%C2%B7%20Trojan%201
+trojan://SvCfTrojanbcdd0a945ddc@proxy.csctvawtfagent.com:443?security=tls&sni=proxy.csctvawtfagent.com&fp=chrome&type=ws&host=proxy.csctvawtfagent.com&path=%2Ftrojan-cf#BIN%20%E2%9C%93%20verified%2014.12%2009%3A38%20UTC%20%C2%B7%20Trojan%201
