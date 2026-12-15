@@ -3,13 +3,13 @@
 Refresh: every 20 minutes. Verification and expiry are recorded in [status.json](status.json).
 Обновление каждые 20 минут. Время проверки и срок действия указаны в [status.json](status.json).
 
-**[All protocols / Все протоколы](https://raw.githubusercontent.com/BIN-Network/Free-VPN-Configs/main/catalog/all.txt)** · 42
+**[All protocols / Все протоколы](https://raw.githubusercontent.com/BIN-Network/Free-VPN-Configs/main/catalog/all.txt)** · 80
 
 | Protocol / Протокол | Entries | Raw URL |
 | --- | ---: | --- |
-| `Hysteria2` | 2 | [RAW](https://raw.githubusercontent.com/BIN-Network/Free-VPN-Configs/main/catalog/hysteria2.txt) |
+| `Hysteria2` | 5 | [RAW](https://raw.githubusercontent.com/BIN-Network/Free-VPN-Configs/main/catalog/hysteria2.txt) |
 | `Shadowsocks` | 16 | [RAW](https://raw.githubusercontent.com/BIN-Network/Free-VPN-Configs/main/catalog/shadowsocks.txt) |
-| `Trojan` | 2 | [RAW](https://raw.githubusercontent.com/BIN-Network/Free-VPN-Configs/main/catalog/trojan.txt) |
-| `VLESS` | 22 | [RAW](https://raw.githubusercontent.com/BIN-Network/Free-VPN-Configs/main/catalog/vless.txt) |
+| `Trojan` | 3 | [RAW](https://raw.githubusercontent.com/BIN-Network/Free-VPN-Configs/main/catalog/trojan.txt) |
+| `VLESS` | 56 | [RAW](https://raw.githubusercontent.com/BIN-Network/Free-VPN-Configs/main/catalog/vless.txt) |
 
 [Client guide / Инструкция](../docs/clients.md)
