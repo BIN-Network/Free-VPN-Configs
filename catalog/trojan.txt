@@ -1,1 +1,1 @@
-trojan://-8Wm42dcxkn2ougZTY8VgASpn3u_bbo2@31.13.208.191:448?security=tls&sni=saratov.gosgenarchive.com&alpn=h2&fp=firefox&type=grpc&serviceName=TrojanGRPC&grpc-service-name=TrojanGRPC#BIN%20%E2%9C%93%20verified%2015.12%2010%3A06%20UTC%20%C2%B7%20Trojan%201
+trojan://-8Wm42dcxkn2ougZTY8VgASpn3u_bbo2@31.13.208.191:448?security=tls&sni=saratov.gosgenarchive.com&alpn=h2&fp=firefox&type=grpc&serviceName=TrojanGRPC&grpc-service-name=TrojanGRPC#BIN%20%E2%9C%93%20verified%2015.12%2010%3A50%20UTC%20%C2%B7%20Trojan%201
