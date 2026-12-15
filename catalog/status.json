@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "state": "published",
-  "snapshot_at": "2026-12-14T23:00:00.364647Z",
+  "snapshot_at": "2026-12-14T23:20:29.463509Z",
   "total_configs": 31,
   "files": [
     {
@@ -14,19 +14,25 @@
       "path": "shadowsocks.txt",
       "protocol": "shadowsocks",
       "count": 9,
-      "sha256": "ea78bfcfb273262038637a5614ce9d621e9ad081496b152d3b5551dd00022358"
+      "sha256": "0acf5951cc3407ad236d8529005352e134f00ba36eed23bb49236eac44a37ed3"
+    },
+    {
+      "path": "trojan.txt",
+      "protocol": "trojan",
+      "count": 1,
+      "sha256": "876d4d1e5f2220aaf1cf3c2a43f7168e12493a30d22b6fe41cc0dc33c34fdfb6"
     },
     {
       "path": "vless.txt",
       "protocol": "vless",
-      "count": 19,
-      "sha256": "d8435e96c2bfa55a6279adcd2ccf1881fee09258c8f9a119fb51587dbe48f670"
+      "count": 18,
+      "sha256": "593bbb2552638410eed2f9ed3d94ae93c08943934220a8a545cb59eb2f7dca1e"
     }
   ],
-  "valid_until": "2026-12-15T01:00:00.374781Z",
+  "valid_until": "2026-12-15T01:20:29.470334Z",
   "combined": {
     "path": "all.txt",
     "count": 31,
-    "sha256": "564328f8d17d0c770a3223d277eaba95a3353a6e2c3c518dfa05f04eea42a6b4"
+    "sha256": "d663bf2f05a7d3cc074a7f3592be4f197e1aad8ce733c50c352c502312cf319a"
   }
 }
