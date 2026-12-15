@@ -1,20 +1,20 @@
 {
   "schema_version": 1,
   "state": "published",
-  "snapshot_at": "2026-12-15T20:01:12.302176Z",
+  "snapshot_at": "2026-12-15T21:04:50.520037Z",
   "total_configs": 1,
   "files": [
     {
       "path": "shadowsocks.txt",
       "protocol": "shadowsocks",
       "count": 1,
-      "sha256": "7623a80da5e1215ebf2d237bb1292dcb6a85a0ef744082188935ec965b22e271"
+      "sha256": "7663c929bd939d3321f4135944642d22d1a6b9fed07a07a7527d47441e95ea50"
     }
   ],
-  "valid_until": "2026-12-15T22:01:12.309623Z",
+  "valid_until": "2026-12-15T23:04:50.529563Z",
   "combined": {
     "path": "all.txt",
     "count": 1,
-    "sha256": "7623a80da5e1215ebf2d237bb1292dcb6a85a0ef744082188935ec965b22e271"
+    "sha256": "7663c929bd939d3321f4135944642d22d1a6b9fed07a07a7527d47441e95ea50"
   }
 }
