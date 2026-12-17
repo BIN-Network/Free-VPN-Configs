@@ -8,7 +8,7 @@
       "path": "shadowsocks.txt",
       "protocol": "shadowsocks",
       "count": 6,
-      "sha256": "3bf265ee0c2fb9da6e2c340b5ea52f9f55181bfef33a0861f61d5edccd02c5de"
+      "sha256": "6e8652ef33aafb849fd77b7353a6dcabbd8271b559701cb23f825dc5a7fc3918"
     },
     {
       "path": "vless.txt",
@@ -21,6 +21,6 @@
   "combined": {
     "path": "all.txt",
     "count": 9,
-    "sha256": "981cfe96b2d525f9ce530710501bbb38dad880240c2ef70dda4c9588522ba1cb"
+    "sha256": "000023e422825e7fb8de991eaa5e1f016a8d3df8fe80b2b2716c8593311a405c"
   }
 }
