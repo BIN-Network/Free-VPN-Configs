@@ -14,13 +14,13 @@
       "path": "shadowsocks.txt",
       "protocol": "shadowsocks",
       "count": 11,
-      "sha256": "50206d3048425a058815fa45221ae9c2025add8dec85a5a1876a532ecc10c93d"
+      "sha256": "b86f1f3fc8d02db88a58acfa6795947873e6a5baeea4ea782bb2de7ad20c91a5"
     }
   ],
   "valid_until": "2026-12-18T10:35:45.954208Z",
   "combined": {
     "path": "all.txt",
     "count": 14,
-    "sha256": "61703c14c4a9be5d0b8bdc38db1d74325aa4055037dd9c8d44124b02ffa10c26"
+    "sha256": "7f90ecba05bb9c7d5c1e389c9a746d9b71330573cc3811c873ab7aa0ae10eab4"
   }
 }
